@@ -1,5 +1,3 @@
-## Deepika
-
 ## Will
 
 ## Eryn
