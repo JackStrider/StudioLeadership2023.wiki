@@ -1,5 +1,3 @@
-## Lilian
-
 ## Zoey
 
 ## Deepika
