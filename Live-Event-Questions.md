@@ -1,6 +1,6 @@
 This document will be used to brainstorm questions we may ask the senior undergrad students during our meetings. Eryn & Deepika are in charge of coming up with 10 (5 each) questions for the investigation.
 
-Questions related to introductions: 
+**Questions related to introductions:** 
 
 1. How is your day going? 
 
@@ -12,7 +12,7 @@ Questions related to introductions:
 
 5. 
 
-Questions related to our investigations (Eryn & Deepika): 
+**Questions related to our investigations (Eryn & Deepika):** 
 
 1. Tell us about your project. - Eryn 
 
