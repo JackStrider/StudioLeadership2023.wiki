@@ -1,5 +1,3 @@
-## Will
-
 ## Eryn
 
 ## Edith
