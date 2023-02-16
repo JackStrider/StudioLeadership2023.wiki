@@ -1,5 +1,3 @@
-## Zoey
-
 ## Deepika
 
 ## Will
