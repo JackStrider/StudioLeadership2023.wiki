@@ -1,0 +1,1 @@
+This document will be used to brainstorm questions we may ask the senior undergrad students during our meetings. Eryn & Deepika are in charge of coming up with 10 (5 each) questions for the investigation.
