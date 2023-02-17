@@ -6,8 +6,8 @@ He took the day off, and I felt really awkward about the whole thing. Like we ha
 
 Looking back on the experience I realize that it can easily be one of the most difficult things about onboarding individuals into preexisting groups. Overcoming that first barrier of social interaction on a new project and helping the new person feel welcome. 
 
+Me and the producer on the game we’re working on right now came up with an idea to help with this. We thought we might start taking individuals who are starting at the company for dinner with the group, when possible, outside of the office. It helps them get acclimated to the group and feel welcome! We ended up doing that with Peter and while I don’t think our dinner was the sole cause of it, he’s been much more outgoing and relaxed in conversations at work since we did that. What might you do to overcome this hurdle of onboarding? 
+
 Week 2 - 
 
 Week 3 -
-
-Me and the producer on the game we’re working on right now came up with an idea to help with this. We thought we might start taking individuals who are starting at the company for dinner with the group, when possible, outside of the office. It helps them get acclimated to the group and feel welcome! We ended up doing that with Peter and while I don’t think our dinner was the sole cause of it, he’s been much more outgoing and relaxed in conversations at work since we did that. What might you do to overcome this hurdle of onboarding? 
