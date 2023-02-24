@@ -23,3 +23,11 @@ As a student, I had a particularly difficult semester where I was struggling to 
 I explained my situation and expressed my concerns about falling behind in class. Instead of dismissing my concerns or simply telling me to work harder, my professor took the time to listen and offer advice. She shared some study techniques that had helped her when she was a student and encouraged me to attend a study group that met regularly.
 
 This experience taught me the importance of seeking help when I need it and the power of having a supportive community. It also reminded me of the impact that a caring and empathetic teacher can have on a student's success.
+
+**Week 3**
+
+I had the opportunity to participate in a project with a team of fellow students. As we began our project, we quickly realized that we had different opinions on how to approach the study. Some team members wanted to focus on quantitative data, while others thought qualitative data would be more useful. We also had differing ideas about the study's design and methodology.
+
+Despite these differences, we knew that we needed to work together to create a successful study. We decided to hold a series of meetings to discuss and debate our ideas, taking turns listening to and respectfully considering each other's opinions.
+
+This experience taught me the importance of collaboration and respectful communication in group projects. Even when we have differing opinions, we can work together to achieve a common goal if we are willing to listen to each other and approach problems with an open mind.
