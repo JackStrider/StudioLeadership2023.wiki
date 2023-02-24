@@ -1,4 +1,4 @@
-<b>Anecdote 1: 1/31/2023</b>
+**Week 1**
 
  
 
@@ -16,4 +16,10 @@ As a result of this conversation, the team ultimately decided to make a change t
 
 This "moment" highlights the importance of open communication and the impact it can have on the quality of results 
 
- 
+**Week 2**
+
+As a student, I had a particularly difficult semester where I was struggling to keep up with the workload in one of my classes. I found the material challenging and was having a hard time staying motivated. One day, after a particularly frustrating class, I went to talk to my professor during office hours.
+
+I explained my situation and expressed my concerns about falling behind in class. Instead of dismissing my concerns or simply telling me to work harder, my professor took the time to listen and offer advice. She shared some study techniques that had helped her when she was a student and encouraged me to attend a study group that met regularly.
+
+This experience taught me the importance of seeking help when I need it and the power of having a supportive community. It also reminded me of the impact that a caring and empathetic teacher can have on a student's success.
