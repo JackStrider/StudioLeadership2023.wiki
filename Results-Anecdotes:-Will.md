@@ -13,3 +13,13 @@ It is painfully obvious when two dancers are fighting and after a particularly h
  
 
 **Week 3** – In high school I was on the robotics team. We all really liked each other and had a great time competing, but in the biggest competition we had been to yet, I was told after the first round that someone else would be taking over driving the bot. The bot took two people to drive it and I had been the one to train on it, but for one reason or another I was told that another member of the team would be in charge of that and I would be put on pit duty (fixing the robot when it comes off the course between matches). I took it hard. It was a massive confidence hit for me and admittedly I sulked for a bit. It took a talk from our coach essentially saying “It sucks, but now you have a choice. Stay sulking and let the team suffer or suck it up and help any way you can.” After that I pulled myself together and led the pit to hot swap components faster than we ever had before. It was hard to swallow my pride, it was hard to take what I saw as a demotion and work with it but realizing that just because I couldn’t drive didn’t mean I couldn’t still be invaluable to the team in another way. Sometimes all you can do is make the best of a crappy situation, and sometimes it is just crappy because of your mentality. 
+
+**Week 4**
+
+**Week 5**
+
+**Week 6**
+
+**Week 7**
+
+**Week 8**
