@@ -21,5 +21,7 @@ It is painfully obvious when two dancers are fighting and after a particularly h
 **Week 6**
 
 **Week 7**
+The student I am working with, Billy, was worried about his future in the game development industry and making a good entry into it. He was mainly concerned with his portfolio and whether or not he should stay in school to get his Master's. I tried to pass on as much knowledge as I had about those two subjects, but I realized after a bit of talking that, like me at his point, he isn't very worried about his capstone. He is trudging along, but it's all tasks that he has been building up to over the past 3 years and the people he is working with are people he chose to work with. For him at least, I should focus on how to best prepare him for the future, not for the present. 
 
 **Week 8**
+During my second talk with Billy, we continued to talk about his future, worked on his portfolio, and covered if he should get his Master's. He decided aginst getting his Master's but has made large strides in his portfolio over the past week. He took all my feedback to heart and seemed very invested in getting it as good as possible. I continued to give him positive encouragement with things like "you have a great foundation, you just need to polish a bit" or "wow, you have improved this so much, good job!". It feels like his mind has already graduated and is in the future. I should continue to support him in bettering his future chances in the job market.
