@@ -9,9 +9,7 @@
     * [Grad Friends Bios: Zoey](https://github.com/JackStrider/StudioLeadership2023/wiki/Grad-Friends-Bios:-Zoey)
   * [Live Event Questions](https://github.com/JackStrider/StudioLeadership2023/wiki/Live-Event-Questions)
 * Live Events
-  * [Leadership Live Event #1](https://github.com/JackStrider/StudioLeadership2023/wiki/Leadership-Live-Event-%231)
-  * [Leadership Live Event #2](https://github.com/JackStrider/StudioLeadership2023/wiki/Leadership-Live-Event-%232)
-* [Leadership Media Artifacts](https://github.com/JackStrider/StudioLeadership2023/wiki/Leadership-Media-Artifacts)
+  * [Leadership Live Event Notes](https://github.com/JackStrider/StudioLeadership2023/wiki/Leadership-Live-Event-Notes)
 * Leadership Practices
   * Results Anecdotes
     * [Results Anecdotes: Deepika](https://github.com/JackStrider/StudioLeadership2023/wiki/Results-Anecdotes:-Deepika)
