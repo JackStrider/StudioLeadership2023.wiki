@@ -8,10 +8,6 @@ This document will be used to brainstorm questions we may ask the senior undergr
 
 3. How much time do you have right now? 
 
-4. 
-
-5. 
-
 **Questions related to our investigations (Eryn & Deepika):** 
 
 1. Tell us about your project. - Eryn 
@@ -36,6 +32,5 @@ This document will be used to brainstorm questions we may ask the senior undergr
 
 11. Can you outline the steps you plan to take to complete the project, including a timeline and milestones? - Deepika 
 
- 
 
 (Prompt For Follow-ups. - Don’t assume they are going to come for a follow-up. - Don’t push them to follow-up if they are uninterested. - Ask them if they would like us to do another check-in and offer an interval. I.e., 1 week later, 2 weeks later, or a month later. - Assure them that dates can be changed, or meetings cancelled if conflicts arise. - If they aren’t interested in doing a follow-up let them know they can always contact us if they change their mind.) 
