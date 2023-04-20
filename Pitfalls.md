@@ -1,0 +1,1 @@
+Mistakes we made or misconceptions we had coming into this course that we would communicate to future students of the course.
