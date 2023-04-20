@@ -1,1 +1,1 @@
-Empty for now
+Thoughts from us about what we did right, things that we could recommend to future students.
