@@ -21,7 +21,6 @@
     * [Results Anecdotes: Will](https://github.com/JackStrider/StudioLeadership2023/wiki/Results-Anecdotes:-Will)
     * [Results Anecdotes: Zoey](https://github.com/JackStrider/StudioLeadership2023/wiki/Results-Anecdotes:-Zoey)
   * [Best Practices](https://github.com/JackStrider/StudioLeadership2023/wiki/Best-Practices)
-  * [Recommended Reading](https://github.com/JackStrider/StudioLeadership2023/wiki/Recommended-Reading)
 * Meta
   * [Naming Conventions](https://github.com/JackStrider/StudioLeadership2023/wiki/Naming-Conventions)
   * [Links](https://github.com/JackStrider/StudioLeadership2023/wiki/Links)
