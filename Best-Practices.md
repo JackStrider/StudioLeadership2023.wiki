@@ -1,1 +1,1 @@
-Thoughts from us about what we did right, things that we could recommend to future students.
+Thoughts from us about what we did right, things that we could recommend to future students of this class.
