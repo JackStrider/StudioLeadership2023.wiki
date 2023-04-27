@@ -7,3 +7,9 @@
 * Create a survey for students to complete before scheduling interviews to gather more information.
 * Create introductions and interview questions to tell and ask students.
 * Make follow-up practices to inform students that they are welcome to meet with you again.
+
+**Zoey:** I agree with Eryn for sure that we did a lot of things right. Some other things I'd add are below, mostly focused on how we made ourselves more approachable.
+* While for the class, it may be important to get students with which we have conversations, making sure that you are taking the student's time into account is key
+* Take their goals into account. We are there to help them, and we tried our best to really accommodate and help however we could to help them get where they wanted to be.
+* As I mentioned in the other section, have a real conversation with the students. It doesn't need to be strictly professional, and in fact, becoming more friendly helps them feel more comfortable.
+* Don't be afraid to mention your own past mistakes when you offer advice. It's both practical and can help them with their own mistakes.
