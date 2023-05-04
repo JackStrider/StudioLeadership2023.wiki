@@ -1,3 +1,5 @@
+**Note**: First meeting with student at week 7
+
 **Week 1** - I was working on a game with Leo and our personalities really conflicted. He had a high standard for our work and was not afraid to express when he thought something could be done better. I was a bit too defensive of my work. Looking back on it, because I had put so much work into my task, I felt really shot down when my work was told it wasn’t where it needed to be. 
 
 After butting heads a couple times and getting frustrated, someone showed me a new point of view. Leo didn’t dislike my work; he loved the game. After realizing this I started to be far more receptive of his feedback and felt better about fixing my work.  
@@ -16,16 +18,28 @@ It is painfully obvious when two dancers are fighting and after a particularly h
 
 ***
 
-**Week 4**
-
-**Week 5**
-
-**Week 6**
+**Week 4** - 
 
 ***
 
-**Week 7** - The student I am working with, Billy, was worried about his future in the game development industry and making a good entry into it. He was mainly concerned with his portfolio and whether or not he should stay in school to get his Master's. I tried to pass on as much knowledge as I had about those two subjects, but I realized after a bit of talking that, like me at his point, he isn't very worried about his capstone. He is trudging along, but it's all tasks that he has been building up to over the past 3 years and the people he is working with are people he chose to work with. For him at least, I should focus on how to best prepare him for the future, not for the present. 
+**Week 5** -
 
 ***
 
-**Week 8** - During my second talk with Billy, we continued to talk about his future, worked on his portfolio, and covered if he should get his Master's. He decided aginst getting his Master's but has made large strides in his portfolio over the past week. He took all my feedback to heart and seemed very invested in getting it as good as possible. I continued to give him positive encouragement with things like "you have a great foundation, you just need to polish a bit" or "wow, you have improved this so much, good job!". It feels like his mind has already graduated and is in the future. I should continue to support him in bettering his future chances in the job market.
+**Week 6** -
+
+***
+
+**Week 7** - I had my first meeting with a student. The student I am working with, Billy, was worried about his future in the game development industry and making a good entry into it. He was mainly concerned with his portfolio and whether or not he should stay in school to get his Master's. I tried to pass on as much knowledge as I had about those two subjects, but I realized after a bit of talking that, like me at his point, he isn't very worried about his capstone. He is trudging along, but it's all tasks that he has been building up to over the past 3 years and the people he is working with are people he chose to work with. For him at least, I should focus on how to best prepare him for the future, not for the present. 
+
+***
+
+**Week 8** - During my second talk with Billy, we continued to talk about his future, worked on his portfolio, and covered if he should get his Master's. He decided against getting his Master's but has made large strides in his portfolio over the past week. He took all my feedback to heart and seemed very invested in getting it as good as possible. I continued to give him positive encouragement with things like "you have a great foundation, you just need to polish a bit" or "wow, you have improved this so much, good job!". It feels like his mind has already graduated and is in the future. I should continue to support him in bettering his future chances in the job market.
+
+***
+
+**Week 9** - Giving Billy my cellphone number was a great idea. He has texted me occasionally with questions and concerns. Giving him a lifeline for when he is feeling lost or discouraged seems to be benefiting him greatly. I wish I had been connected with him earlier so I could give him this level of support during the entirety of his last year or even semester. Getting to the students early will help much more in making sure they have a good post graduation foundation.
+
+***
+
+**Week 10** - 
