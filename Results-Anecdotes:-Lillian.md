@@ -1,11 +1,16 @@
+Anecdote 1 - 1/23
 I haven’t had the opportunity to lead anyone in a workplace environment; however, I’ve had an opportunity to lead in a creative group project at school. 
 
 At my old art school, we had a group project where we had to make a fully functional app and present an app to the class. The class was Fundamentals of Interactive Design. In the group, it was two guys and another girl, and we started throwing out ideas. There wasn’t a designated leader for the group, and we only had two people taking notes, which was me and the other girl. After one hour and a break, we came up and chose the idea that the two guys proposed. I personally didn’t like the idea because I didn’t know anything about car parts and where to get them. 
 
- 
-
 Once we came up with the idea, now it’s time to start on who's doing what part of the app and the information. This is where the dynamic of the “problem” started because there was no discussion or direction on what type of car part app we were going to do or who’s going to do what. At this point I started to get worried and annoyed because I wanted to make sure the project came out right. The next class day, when we got into our groups, I waited to see who would initiate the conversation. Which no one did, so I asked them what car app we wanted to do and who’s going to do what because we only have a week left. After doing some research and communicating, we came up with a car parts app where you find car parts for your vehicle. This app is for people who love cars and know car parts. Once we had that taken care of, I asked how many pages will be in our app. I tried to help by looking up what we needed for picking up items. I offered to do the locations and the map to where the users can and pick parts from. In the end, we finished the project with a good grade, but the challenges that came with it were very difficult. 
 
- 
-
 After revisiting this story, I feel I should’ve come to the group without an attitude and annoyance. I should’ve volunteered to be the team leader, but I wanted everybody to feel included and involved. I did take over a little because I wanted the project to be finished and be done right. The practice I would take apart from this is speak up and communicate your concerns and thoughts. 
+
+Anecdote 2 - 2/23
+
+At my old Art college, we had to work in a group to create a poster from a design era. The professor picked the groups, and I was in a group with two other students. We were all friends and cool with each other, which made the project easier. The graphic design movement we got was Art Nouveau and the subject we chose was old school Coke Coca bottle. We came up with sketches that incorporated Art Nouveau and the Coke bottle. We came up with some good ideas but the only “problem” we had was which idea we were going to use. 
+
+At this time, we didn't have a group leader, so we went around and talked about our ideas and why we chose it. After going around and explaining our sketches, I could tell there was tension between the two group members because they both thought their ideas should be used. That night I took it upon myself to sketch out one big sketch that incorporated all three of our ideas. When I went back to class that next day, I showed them what I had sketched up and they liked it with a few adjustments. We started designing the poster and got good grades on it. 
+
+After revisiting the story, I feel like I did a good job making sure everyone's ideas were used for the project. However, I realize it's not a good idea to be in a group with friends all the time because everyone feels their ideas are the best and wants to use their ideas over the rest.  
