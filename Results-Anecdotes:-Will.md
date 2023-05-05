@@ -1,4 +1,4 @@
-**Note**: First meeting with student at week 7
+**Note: First meeting with student at week 7**
 
 **Week 1** - I was working on a game with Leo and our personalities really conflicted. He had a high standard for our work and was not afraid to express when he thought something could be done better. I was a bit too defensive of my work. Looking back on it, because I had put so much work into my task, I felt really shot down when my work was told it wasn’t where it needed to be. 
 
@@ -42,19 +42,19 @@ It is painfully obvious when two dancers are fighting and after a particularly h
 
 ***
 
-**Week 10** - 
+**Week 10** - Upon reflecting on this process more I realize that simply having office hours when/where the students can find you is not enough. They may not need support at that time or may be focused on something else. As mentors it is our job to be there when they need us. While yes, office hours are helpful, having that second means of communication outside of those hours, like a cell number, Discord account, email, is a very necessary component. 
 
 ***
 
-**Week 11** -
+**Week 11** - It was my hope through this process that I would be in person once a week to meet with students. I was not able to accomplish that. On the occasions I was able to be in person I noticed an immediate demeanor change in Billy. I was able to use open body language and light praise to completely change how he interacted with me. Our interactions changed from fact based "How do I do this? Do you know where I could go to ____", to emotion based "I am worried that ___. It is frustrating that ___." I encourage future mentors to be in person when able. Foster a connection and truly get to know the students so they can better trust you. Only when they trust you can they truly digest your advice and help.
 
 ***
 
-**Week 12** - 
+**Week 12** - As we approach the end of the semester the interaction with my student has dwindled. He has been focused on finals and graduation, as he should be, and thus only reaches out with the occasional question. My purpose is to help him, but also to wait till he wants help. Having the ability to contact me without needing to book office hours has allowed him to become far more comfortable with asking me for advice. It feels less formal, which I have found aids our interactions a lot.
 
 ***
 
-**Week 13** -
+**Week 13** - My advice to future mentors is to begin formal, office hours, introductions, opening questions/script, but to then quickly skirt away from that. The students are use to that systematic style having been in school for over a decade and a half, so some may feel uncomfortable or untrusting if you try to be their friend or get them to open up from jump. Rather I would advise, and it is the job of future mentors to use their digression as to what degree to do this, that you slowly let the formality screen slip away. You should mirror their level of openness but one step down. If they want to be formal and rigid, mirror that but slightly less. If they are instantly relaxed, unformal, and open, take advantage of their willingness to interact and begin finding how you can help them.
 
 ***
 
@@ -63,3 +63,7 @@ It is painfully obvious when two dancers are fighting and after a particularly h
 ***
 
 **Week 15** -
+
+***
+
+**Week 16** - 
