@@ -2,7 +2,7 @@
 
 **Pronouns**: She/Her 
 
-**Age**: 22 (Almost 23) 
+**Age**: 23 
 
 **Degree**: Industrial and Product Design (BA) 
 
