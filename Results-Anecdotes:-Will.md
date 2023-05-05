@@ -43,3 +43,23 @@ It is painfully obvious when two dancers are fighting and after a particularly h
 ***
 
 **Week 10** - 
+
+***
+
+**Week 11** -
+
+***
+
+**Week 12** - 
+
+***
+
+**Week 13** -
+
+***
+
+**Week 14** -
+
+***
+
+**Week 15** -
