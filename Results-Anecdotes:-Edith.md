@@ -1,17 +1,91 @@
+
+***
+
 **Week 1 – Asking for help on a new job.** 
 
-I was a new Junior Interaction Designer in the company I used to work for back in my home country. As I was newly appointed, I still didn’t know my supervisors well –it also didn’t help that in my previous job It was just a team of two, so I didn’t have the opportunity to collaborate and interact with other colleagues-. I was a bit scared of making mistakes as a new designer in the field, so even when I had a problem, I just kept it to myself, as I felt that I didn’t want to bother my supervisor’s or other colleagues with my mistakes. 
+I was a new Junior Interaction Designer in the company I used to work for back in my home country. As I was newly appointed, I still didn’t know my supervisors well –it also didn’t help that in my previous job It was just a team of two, so I didn’t have the opportunity to collaborate and interact with other colleagues-. I was a bit scared of making mistakes as a new designer in the field, so even when I had a problem, I just kept it to myself, as I felt that I didn’t want to bother my supervisor or other colleagues with my mistakes. 
 
-I remember one of the daily meetings I had with my supervisor; he was worried that I never asked for help and was worried that I was getting overwhelmed with the workload I had. I told him the worries that I had and the negative experience I had in my previous job regarding asking for help or check-ups with my ex-boss. He was understanding and proposed more live meetings and checkups to be sure I was on track as my peers. 
+I remember one of the daily meetings I had with my supervisor; he was worried that I never asked for help and was worried that I was getting overwhelmed with the workload I had. I told him about the worries that I had and the negative experience I had in my previous job regarding asking for help or check-ups with my ex-boss. He was understanding and proposed more live meetings and checkups to be sure I was on track as my peers. 
 
 Looking back, I only wish that I talked more about my concerns earlier. My supervisor was understanding and made sure I was comfortable learning while doing my job. 
 
+
+***
+
+
 **Week 2 – Intonation is the key to communication** 
 
-Something I was told my whole life is that sometimes the way that I talk can be super monotonous, especially when it comes to talking with new people I don’t know previously or talking about topics that don’t interest me much. This became known in one of my design classes while doing my bachelor's degree – we were tasked with doing an individual presentation about a topic and sharing that with the whole class. When it came to feedback, the teacher said the graphics and information of the presentation was superb, but the monotony of my voice made the presentation boring and difficult to keep up with, especially with such an extensive topic. 
+Something I was told my whole life is that sometimes the way that I talk can be super monotonous, especially when it comes to talking with new people I don’t know previously or talking about topics that don’t interest me much. This became known in one of my design classes while doing my bachelor's degree – we were tasked with doing an individual presentation about a topic and sharing that with the whole class. When it came to feedback, the teacher said the graphics and information of the presentation were superb, but the monotony of my voice made the presentation boring and difficult to keep up with, especially with such an extensive topic. 
 
-Thanks to my teacher, I improved a bit in intonation practices, but I still struggle today trying to make sure that I don’t sound monotonous when I’m nervous or trying to get a point across with people that I don’t know. 
+Thanks to my teacher, I improved a bit in intonation practices, but I still struggle today trying to make sure that I don’t sound monotonous when I’m nervous or trying to get a point across to people that I don’t know. 
 
 I wish that I could have had intonation or speech practices when little –I was a really shy kid, and looking back to that, I feel that’s one of the reasons I’ve always had intonation issues-. 
 
-Week 3 -  
+
+***
+
+**Week 3 -  Remember to have enough sleep**
+
+Our body is strong yet fragile at the same time, like a really well-built clock, and as with every clock, we need to make sure to give the correct maintenance to ensure that everything is running smoothly and correctly without any type of interference. When we start diving deep into our studies and careers, sometimes we just forget about taking proper care of ourselves as our mind is just running busy with a lot of tabs open all the time. I learned this the hard way during my undergraduate days. 
+
+I was in the middle of a trimester, juggling two core classes that required a lot of attention for their finals: one was Visual Communication Design and the other was Ergonomics. These two classes had their finals just days after the other, with the only difference being that the first was an individual final and the latter was a group final. Having prioritized the individual final, our group came to realize we might need to pull an all-nighter to be able to pull off a well-researched ergonomic product from just sketches, as we needed to do a whole rapid prototyping construction, blueprints with the exact measurements that availed the research is done and a well-built 3D model that could help us visualize what the product would be done. We somehow pulled it through during that night; we realized as we were stressed and losing sleep, we were starting to lose coherent thoughts and it was affecting our productivity as we were producing more mistakes than moving forward. Our solution? We started to take turns sleeping in a separate room to recharge and keep ¾ the people working all the time on the project. We decided to do this in order of priority, and being the one in charge of the blueprints taken from our 3D project I decided to be the last because nobody else could do it as I had more experience with them. I pulled through maybe 3 am or 4 a.m. when all 3 of my group said at the same time to go sleep, as I was looking like a walking zombie mumbling about measurements in millimetres. 
+
+In the end, we were able to pull a good project together and managed to make the deadline (the very next day at 9 am) at the cost of almost having no sleep and doing the final presentation in the same clothes from the night before. And the funny thing is, we were not the only group that experienced this, as the other 3 groups had the same experience! By the end of the class, you could see all of us gathered sleeping around, be it inside of the classroom or outside on benches and near our projects. Having experienced that, I vowed to make sure that I always had the opportunity to sleep correctly or recharge batteries while making a final project, as I know that if we were well rested, most of the mistakes, the grogginess we felt and the incoherences we spoke wouldn’t have occurred at all in the first place. 
+
+***
+
+**Week 4 -  Milestones are Your Friend**
+
+One time when I was working for the first time as a designer, I was tasked with a complicated project with different and complex processes of research, production, and feedback that involved an engineering team and a Human Resources team. I needed to manage my time as efficiently as possible due to its nature because I knew beforehand that it would take a lot of iterations in the features to start going forward with the solution- and if I made a mistake, it could set back the other teams and their deadlines for days at best and weeks at worst. 
+
+We started defining the goal and needs for the project as a team, and we concluded that we needed to be able to track progress and identify bottlenecks in the sprints at the same time; that’s how we settled on milestones. These milestones will make us able to invest the correct amount of effort in our task while prioritizing properly the most important parts of the project. 
+
+During the first few weeks, we struggled to find the correct rhythm for managing milestones, but as the weeks and milestones ran their course, we found ourselves being more productive than we expected and being able to manage time more efficiently too.  
+
+***
+
+**Week 5 -  Learn when to say no**
+
+***
+
+**Week 3 -  **
+
+***
+
+**Week 6 -  **
+
+***
+
+**Week 7 -  **
+
+***
+
+**Week 8 -  **
+
+***
+
+**Week 9 -  **
+
+***
+
+**Week 10 -  **
+
+***
+
+**Week 11 -  **
+
+***
+
+**Week 12 -  **
+
+***
+
+**Week 13 -  **
+
+***
+
+**Week 14 -  **
+
+***
+
+**Week 15 -  **
