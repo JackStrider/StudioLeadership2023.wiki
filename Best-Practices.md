@@ -13,3 +13,11 @@
 * Take their goals into account. We are there to help them, and we tried our best to really accommodate and help however we could to help them get where they wanted to be.
 * As I mentioned in the other section, have a real conversation with the students. It doesn't need to be strictly professional, and in fact, becoming more friendly helps them feel more comfortable.
 * Don't be afraid to mention your own past mistakes when you offer advice. It's both practical and can help them with their own mistakes.
+
+**Lillian** I think we overall did everything right with what we were presented with in the class. I will write a few bullet points on what should help future students in this class.
+* Have a syllabus out on what is the overall mission of the class and how to accomplish the class.
+* Have weekly meetings with other graduate students.
+* Ask undergraduate students what they need from graduate students
+* Don’t have to be professional but be more inviting and friendly when talking to the undergraduate. 
+* Be yourself. 
+* Be mindful of your other graduate and undergraduate students
