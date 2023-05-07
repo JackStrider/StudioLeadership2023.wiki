@@ -61,7 +61,10 @@ Anecdote 12 This is part 2 of my thoughts about the class. Once we figured out w
 ***
 
 Anecdote 13 This is my last thoughts about the class. I would have felt more comfortable interviewing some Graphic Design students because I had more in common with those students. I know some IAM students probably felt that I couldn't help them because of my major, which I understand.
-Anecdote 14 While mentoring I realize, I never really mentored anyone before when it comes to career. I never consider myself a mentor because I’m still figuring my life out but I do know certain things that can help other people. However, when I was mentoring the student I felt comfortable because I know something about looking for a job in my field and portfolio. I also felt comfortable because we were texting. I will practice more on my mentoring skills. 
+
+***
+
+Anecdote 14 While mentoring I realize, I never really mentored anyone before when it comes to career. I never consider myself a mentor because I’m still figuring my life out, but I do know certain things that can help other people. However, when I was mentoring the student I felt comfortable because I know something about looking for a job in my field and portfolio. I also felt comfortable because we were texting. I will practice more on my mentoring skills. 
 
 ***
 
