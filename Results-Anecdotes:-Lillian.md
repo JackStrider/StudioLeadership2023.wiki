@@ -1,3 +1,5 @@
+** Anecdote 8 is when I started my interview** 
+
 Anecdote 1 - 1/23
 I haven’t had the opportunity to lead anyone in a workplace environment; however, I’ve had an opportunity to lead in a creative group project at school. 
 
