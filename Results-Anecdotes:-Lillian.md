@@ -21,34 +21,28 @@ After revisiting the story, I feel like I did a good job making sure everyone's 
 
 ***
 Anecdote 3
-
+The entire grad school experience is a bit overwhelming because it is a lot of responsibility and writing about your experience about certain topics. However, this experience has helped and taught me about myself and my future.
 ***
-
 Anecdote 4
-
+I wish I had more opportunity to learn and work in a group so I can be able to help other people out and have the confidence to know what I’m talking about is right.
 ***
-
 Anecdote 5
-
+I never thought about being a leader of anything but having classes where I’m put in different situations , changed my way of thinking. Now I know I’m able to work in groups and become a leader when the time is right. 
 ***
-
 Anecdote 6
-
+This semester I had a chance to work in a group of 7-8 students for a class. The class was about coming together and creating a prototype or mock app that would be presented. We all decided we were going to make a game. Everyone had their own designated tasks and every week we came together to tell the team what we worked on. I was assigned to create the brand identity of the game and work beside another student with PR/Marketing strategic plans. This was my first time creating a PR/Marketing strategic plan because most of the time I’m just creating. I already knew what I was doing when it came to creating a brand identity. It was awesome working with people that like to talk things out and listen to other people’s opinions. 
 ***
-
 Anecdote 7
-
+This anecdote is how I felt about my upcoming interview with my undergrad student. My grad friends and I had to make an appointlet to schedule appointments to meet the undergrad. I never made an appointlet before nevertheless set up a meeting with another student. I was completely nervous about having a meeting with another student about something that I’m struggling with myself. However, I do have experience in some areas. I was hoping it went well. 
 ***
-
-Anecdote 8 This week is when I talked to my undergrad student. My undergrad  When I talked to Nugget
-
+Anecdote 8
+This week is when I talked to my undergrad student. My undergrad and I spoke via Discord and I asked them if they felt comfortable with texting or voicing. They felt comfortable with texting so I started introducing myself and who I was so they would feel comfortable sharing with me. I also mentioned whatever we talk about stays between us. Before talking about our conversation, I will conceal their identity. The first couple questions were about applying for jobs. I asked if they have any idea of what type of jobs they’re looking for and what their major was. Their major is Game Art with a minor in programming and they have been applying for jobs in software and graphic design. I told them they already for the skills to work in those areas but are trying to find a graphic design job in Chicago. Their main focus is to find a job in Illinois, but they have looked outside of Illinois. Then, I gave them what I did when looking for jobs in my field like applying for jobs remotely or junior Art designer. The next question I asked really got the conversation started. I asked them “Do you have a portfolio?” And they answered, “they’re putting one together but weren't sure where to begin” and they wanted suggestions. I simply said show the work where you told yourself “I did that '' or work you felt confident will. I suggested starting with their game art classes then go to their programming classes. Our conversation lasted an hour, and I ended off saying put 1-2 items of each project from start to end and show off the work that goes with the job you want. We ended off on a great note and I hope the best for them.
 ***
 
 Anecdote 9 After talking to my undergraduate student, I wish someone would have talked and set down with me about my portfolio. I wish I had someone that went through the process of figuring out what I need to put in my portfolio, how my portfolio should look, and how to present it. To this day, I don’t know how to update my portfolio and what I should put in it. I got discouraged and complacent when it comes to my portfolio. Now that I talked to the undergrad student, I will start working on my portfolio and get it where it needs to be for my career.
 
 ***
-
-Anecdote 10 This is part 2 of my thoughts about the interview with the undergrad. I wish I had someone when I was in undergrad to help look for a job in my field. If not help me but point me in the right direction. I didn’t have the opportunity to have someone help me pick out the right jobs or know anybody in my field that knew anybody. I thought once I graduated I would start my career but I couldn't because the pandemic happened. Don’t get me wrong I did some freelance work but I had to self teach myself about freelance work. I know it's up to the students to ask for help but sometimes we need a little push. Now that I talked to the undergrad, I know what I’m looking for in a career and where to ask. 
+Anecdote 10 This is part 2 of my thoughts about the interview with the undergrad. I wish I had someone when I was in undergrad to help look for a job in my field. If not help me but point me in the right direction. I didn’t have the opportunity to have someone help me pick out the right jobs or know anybody in my field that knew anybody. I thought once I graduated, I would start my career, but I couldn't because the pandemic happened. Don’t get me wrong I did some freelance work, but I had to self-teach myself about freelance work. I know it's up to the students to ask for help but sometimes we need a little push. Now that I talked to the undergrad, I know what I’m looking for in a career and where to ask. 
 
 ***
 
@@ -68,7 +62,7 @@ Anecdote 14 While mentoring I realize, I never really mentored anyone before whe
 
 ***
 
-Anecdote 15 I learned about working in a group. It's okay to work in a group because you don't have to worry about working on everything by yourself.  And I also learned that if you work together and have a common understanding , we can get the project done in time.
+Anecdote 15 I learned about working in a group. It's okay to work in a group because you don't have to worry about working on everything by yourself.  And I also learned that if you work together and have a common understanding, we can get the project done in time.
 
 ***
 
