@@ -1,4 +1,4 @@
-
+# Anecdote 1
 Within the last week, my studio has welcomed a new member to the team. I will call him Peter. He is immensely talented in the work he does and with the way my studio is structured, he is slated to work on several different projects this year alone and brings some much-needed value to a part of each game that he touches. We expected his availability to start work in the studio, and thankfully the team was aware of the step in the project that Peter would be entering at. 
 
 That in mind, he started his first day and much of the day was dedicated to helping make him aware of the state of the projects, our work methodologies, introductions, and overall helping him feel welcome. It was overall a pleasant affair. And, personally, I am incredibly happy with how well he fits onto the team. The issue we met was that we slated a group trip for the next day for the company to ski together. His second day, but most of us wouldn’t be in the office. We offered for him to come, but having just moved, he didn’t have any gear or want to rent any, since the rental place was expensive. 
