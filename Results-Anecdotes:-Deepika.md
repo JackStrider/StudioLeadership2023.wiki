@@ -35,3 +35,12 @@ This experience taught me the importance of collaboration and respectful communi
 **Week 4**
 
 Once as a group leader for a class project, I noticed that one of our team members was not contributing much to the project. Instead of taking over the task, I spoke to the team member privately and asked for their input and suggestions. By empowering them to take ownership of their work, they became more invested in the project and contributed significantly to our team's success.
+
+
+**Week 5**
+
+During my junior year of college, I was assigned to a group project in my marketing class. Our task was to develop a plan for a local business. My group consisted of four other students, each with their own unique perspectives and ideas.
+
+From the outset, I knew that effective collaboration would be essential for our group's success. I made a conscious effort to listen to my group members' ideas, ask for their input, and provide constructive feedback.
+
+Through our collaboration, we were able to develop a comprehensive marketing plan that exceeded our professor's expectations. We presented our plan to the class and received high marks for our creativity and attention to detail.
