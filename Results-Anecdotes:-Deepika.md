@@ -31,3 +31,7 @@ I had the opportunity to participate in a project with a team of fellow students
 Despite these differences, we knew that we needed to work together to create a successful study. We decided to hold a series of meetings to discuss and debate our ideas, taking turns listening to and respectfully considering each other's opinions.
 
 This experience taught me the importance of collaboration and respectful communication in group projects. Even when we have differing opinions, we can work together to achieve a common goal if we are willing to listen to each other and approach problems with an open mind.
+
+**Week 4**
+
+As a group leader for a class project, I noticed that one of our team members was not contributing much to the project. Instead of taking over the task, I spoke to the team member privately and asked for their input and suggestions. By empowering them to take ownership of their work, they became more invested in the project and contributed significantly to our team's success.
