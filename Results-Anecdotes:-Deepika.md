@@ -34,4 +34,4 @@ This experience taught me the importance of collaboration and respectful communi
 
 **Week 4**
 
-As a group leader for a class project, I noticed that one of our team members was not contributing much to the project. Instead of taking over the task, I spoke to the team member privately and asked for their input and suggestions. By empowering them to take ownership of their work, they became more invested in the project and contributed significantly to our team's success.
+Once as a group leader for a class project, I noticed that one of our team members was not contributing much to the project. Instead of taking over the task, I spoke to the team member privately and asked for their input and suggestions. By empowering them to take ownership of their work, they became more invested in the project and contributed significantly to our team's success.
