@@ -21,3 +21,11 @@
 * Don’t have to be professional but be more inviting and friendly when talking to the undergraduate. 
 * Be yourself. 
 * Be mindful of your other graduate and undergraduate students
+
+**Deepika**:
+The following are some practices that, in my opinion, future students should continue, based on the positive outcomes we achieved in our approach:
+* Weekly meetings with other graduate students
+* Dividing the weekly tasks and maintaining a spreadsheet to track our progress
+* By conducting a survey, gathered the perspectives of undergraduate students on the individual they wish to engage with for discussing their projects
+* Co-ordinating and arranging meetings with undergraduate students to talk about their capstone projects
+
