@@ -52,3 +52,19 @@ When facing a challenging task or problem, I always try to approach it with a gr
 **Week 7**
 
 Vision: During a group project, I realized that we were all working towards different goals. Instead of letting the project devolve into chaos, I took charge and presented a clear vision for what we wanted to achieve. This helped to align everyone's efforts and ultimately led to a successful project outcome.
+
+**Week 8**
+
+**Week 9**
+
+**Week 10**
+
+**Week 11**
+
+**Week 12**
+
+**Week 13**
+
+**Week 14**
+
+**Week 15**
