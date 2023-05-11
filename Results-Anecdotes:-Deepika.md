@@ -46,7 +46,9 @@ From the outset, I knew that effective collaboration would be essential for our 
 Through our collaboration, we were able to develop a comprehensive plan that exceeded our professor's expectations. We presented our plan to the class and received high marks for our creativity and attention to detail.
 
 **Week 6**
+
 When facing a challenging task or problem, I always try to approach it with a growth mindset. Instead of giving up or feeling defeated, I focus on what I can learn from the situation and how I can improve in the future. This helps me to stay motivated and continually develop my leadership skills.
 
 **Week 7**
+
 Vision: During a group project, I realized that we were all working towards different goals. Instead of letting the project devolve into chaos, I took charge and presented a clear vision for what we wanted to achieve. This helped to align everyone's efforts and ultimately led to a successful project outcome.
