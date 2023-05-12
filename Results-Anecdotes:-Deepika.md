@@ -75,6 +75,7 @@ Once, there was a team struggling to meet its sales targets. The team leader, "L
 This anecdote narrates the important skill of managing your tasks and co-ordinating with the other team members. I had the opportunity during this course to co-ordinate the meetings between grad and undergrad students. This has been an important skill that visualizes the important of communication and co-ordination.
 
 **Week 13**
+
 The supportive group leader
 During a challenging group project, a student named Mark emerged as a natural leader. Recognizing that effective teamwork was crucial for success, Mark took the initiative to establish a clear vision and distribute tasks based on each team member's strengths. 
 
