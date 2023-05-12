@@ -55,11 +55,20 @@ Vision: During a group project, I realized that we were all working towards diff
 
 **Week 8**
 
+During my recent experience as a mentor, I had a realization that I had never formally mentored anyone in their career before. Initially, I hesitated to consider myself a mentor, as I am still figuring out my own path in life. However, I also recognized that I possessed valuable knowledge and insights that could benefit others.
+
 **Week 9**
+
+During my freshman year of college, I joined a student organization and quickly found myself taking on a leadership role as the events coordinator. One of the first challenges I faced was organizing a large-scale charity fundraiser. I had to delegate tasks, communicate with various vendors, and motivate team members to achieve our goals. It was a tremendous learning experience that taught me the importance of clear communication, and adaptability. Despite the initial setbacks, the event turned out to be a huge success, and I realized that effective leadership is not only about guiding others but also about fostering a sense of teamwork and resilience.
+
 
 **Week 10**
 
+Once, there was a team facing a challenging project deadline. The team leader, "Alex," noticed that team morale was low, and everyone seemed stressed and overwhelmed. Instead of pushing the team harder, Alex took a different approach. They organized a team meeting to discuss the challenges openly and encouraged team members to share their concerns and frustrations. Alex listened attentively, validated their feelings, and offered support. The team felt heard and understood, which boosted morale. With renewed energy and a sense of camaraderie, they worked together more efficiently and successfully met the deadline.
+
 **Week 11**
+
+Once, there was a team struggling to meet its sales targets. The team leader, "Lisa," noticed that her team was feeling demotivated and burnt out, so she decided to take action. Lisa scheduled one-on-one meetings with each team member to get to know them better and understand their individual strengths and challenges. She listened actively and provided support and guidance wherever she could. As a result of her empathy and support, the team was able to exceed its sales targets for the quarter.
 
 **Week 12**
 
