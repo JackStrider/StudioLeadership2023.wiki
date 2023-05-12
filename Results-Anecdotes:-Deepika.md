@@ -72,8 +72,16 @@ Once, there was a team struggling to meet its sales targets. The team leader, "L
 
 **Week 12**
 
+This anecdote narrates the important skill of managing your tasks and co-ordinating with the other team members. I had the opportunity during this course to co-ordinate the meetings between grad and undergrad students. This has been an important skill that visualizes the important of communication and co-ordination.
+
 **Week 13**
+The supportive group leader
+During a challenging group project, a student named Mark emerged as a natural leader. Recognizing that effective teamwork was crucial for success, Mark took the initiative to establish a clear vision and distribute tasks based on each team member's strengths. 
 
 **Week 14**
 
+Conflict Resolution: While working on a team project, conflicts arose between two team members. As a leader, I mediated the situation by facilitating a respectful and constructive conversation. By encouraging open dialogue and finding common ground, we were able to resolve the conflict and maintain a positive working relationship, ultimately leading to successful project completion.
+
 **Week 15**
+
+This anecdote describes all the skills I gained during this course. They are effective communication, consistency and patience, being an empathetic leader, encouraging team members, having a clear vision and goal, having a mindset of growth.
