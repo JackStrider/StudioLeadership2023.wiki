@@ -53,11 +53,11 @@ As years pass, I've come up with some key points to maintain healthy boundaries 
 ***
 
 
-**Week 6 - Be on Time**
+**Week 6 - Being on Time is important**
 
-Something really fun about coming from a different culture and country is the difference in some relatively common life patterns, just like the simplicity of being on time. Back home, "being on time" depending on the situation could just mean be there after 15 or 30 minutes - you don't want to be so early that nobody besides you and the host is there or so late you are basically the last one to come -. 
+Something really fun about coming from a different culture and country is the difference in some relatively common life patterns, just like the simplicity of being on time. Back home, "being on time" depending on the situation could just mean being there after 15 or 30 minutes - you don't want to be so early that nobody besides you and the host is there or so late you are basically the last one to come -. 
 
-As someone who's currently trying to keep up with the lifestyles overseas, I find myself sometimes scrambling to get someplace on time by Americans standards, which is way more to the dot than I am accustomed to. Something that has really helped me is planning my schedule ahead while taking into consideration possible mishaps or blockers in my way, making sure to get out early to arrive a few minutes early to places and make sure that I'm punctual to events, meetings or just hanging ou with friends.
+As someone who's currently trying to keep up with the lifestyles overseas, I find myself sometimes scrambling to get someplace on time by American standards, which is way more to the dot than I am accustomed to. Something that has really helped me is planning my schedule ahead while taking into consideration possible mishaps or blockers in my way, making sure to get out early to arrive a few minutes early to places and make sure that I'm punctual to events, meetings or just hanging out with friends.
 
 Remember: Punctuality is a skill that you will use every day in your life, not only has a professional but also as part of your community. It shows respect for your time and other's people's time. Punctuality can help your schedule, help you save money and change the way people perceive you as a person.
 
@@ -73,11 +73,17 @@ Something we can do is try to use more positive language in our work environment
 
 ***
 
-**Week 8 -  Voice Modulation**
+**Week 8 -  Voice Modulation is the key to success**
+
+I've always had struggles modulating my voice; by Dominican (and also American) standards I talk too low and sometimes too fast when I'm nervous or excited. Since coming to this country I've heard more than once the phrase "Could you repeat that?", "Why are you talking so low/fast?", "Would you mind repeating that again, I didn't understand" while talking to people.
+
+Something I like to remind myself and others is that the way we talk and express ourselves can affect how we are understood by other people. Voice modulation and intonation can help us get our point across and grab the attention of whoever we are talking to; it can help us feel confident and more professional when needed; I've made my fair share of mistakes in interviews and project meetings throughout my life. However, I now see them as valuable learning experiences and can even laugh about them. I now start thinking about how I can do better next time and try to brainstorm in ways to ensure I'm getting my point across more confidently than before
+
+Voice modulation is not easy, but also not impossible; it's practice, practice and more practice! Talking loud and clear, practising different ways to say the same thing, keeping things simple yet accurate, stressing on more powerful words, trying to connect with the other person to engage them in the conversation, taking pauses as needed, modulating your enthusiasm, all of these tips have helped me try to have more voice modulation and being a more confident speaker, so I hope any of these can be help of you in the future.
 
 ***
 
-**Week 9 -  The Perfect Interview**
+**Week 9 -  The Perfect Interview (doesn't exist)**
 
 ***
 
