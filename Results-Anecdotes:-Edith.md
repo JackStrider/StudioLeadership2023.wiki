@@ -63,19 +63,25 @@ Remember: Punctuality is a skill that you will use every day in your life, not o
 
 ***
 
-**Week 7 -  **
+**Week 7 - Positive attitude, a magnet of opportunities **
+
+Being a positive team player is a crucial skill in any work environment. This can foster better relationships with colleagues, assist in stress management, and potentially lead to becoming a role model in your job; not only that, having a positive mindset helps us try to get the best out of a hard situation, not only in work but in life in general.
+
+Sometimes we are really caught up with awful news, stress from work, or enduring different hardships in our private life, and unknowingly, these problems start to accumulate on us like pebbles in a jar; after a while, you can't see anymore thru the jar -you are only able to see these hardships and somehow they start to make prevalence in your daily routine+ the worst that can happen is that you start bringing these bad vibes from your workplace to your home, never catching a breath of fresh air in between. 
+
+Something we can do is try to use more positive language in our work environment; positivity is contagious! (no pun intended) so when you start being positive you'll find out that others start being positive too. We can also make sure to compliment on a job well done and offer feedback in a positive light, as we all are making efforts in our projects and skill sets -let's bring these feedbacks as positive points of improvement, highlighting what was awesome, what could be better and lastly what should definitely be changed, this way you can offer solutions to tasks in a positive way-. 
 
 ***
 
-**Week 8 -  **
+**Week 8 -  Voice Modulation**
 
 ***
 
-**Week 9 -  **
+**Week 9 -  The Perfect Interview**
 
 ***
 
-**Week 10 -  **
+**Week 10 -  Take care of your eyes, seriously**
 
 ***
 
