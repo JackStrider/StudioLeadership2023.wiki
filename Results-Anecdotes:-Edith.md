@@ -85,6 +85,16 @@ Voice modulation is not easy, but also not impossible; it's practice, practice a
 
 **Week 9 -  The Perfect Interview (doesn't exist)**
 
+Over the past few months, I have had around 50 interviews for internships in my career. It is important to note that having a perfect interview is not feasible, but you can put in all your effort to ensure a smooth process and effectively convey your message to the interviewer.
+
+Let's divide it into 4 steps:
+1. Research the company: these are things you should know and probably will expect you to know. If you have the opportunity to talk to colleagues or people who have worked with the company go for it!
+2. Before the Interview: to minimise the nervous jitters and make sure you're prepared try to create or think about questions they might ask you during the interview - this will help you to mentalise for the day and make sure you feel like you are all well prepared for it. Also, make sure to have breakfast! A full tummy won't make you feel anxious or lightheaded during your interview, so make sure to eat and have a good amount of water to ensure you're feeling 100%.
+3. During the Interview: you researched, you practised, and now let's get to it! Remind yourself "I know what I'm doing, I know the answers to these questions". Take it slow and time your speaking time; the interviewer wants answers, so if you take a little bit of a pause (even though it might seem uncomfortable to you) it's better than blabbering an answer right away. Also, be sure to ask questions related to possible expectations and what their desired worker is -this will help you know if this position is the one for you and if you can visualise yourself working with this company.
+4. Last but not least: the follow-up. Recruiters are always busy with hundreds (or thousands) of applications, make sure to follow up with a thanks e-mail after the initial interview, and after 2 weeks if you hadn't received an answer, make sure to send another email as a follow-up to the opportunity. This will make it as if you're really interested in the position and might help you land another interview.
+
+My last tip for you: don't get discouraged. You'll maybe have to apply dozens of times to land an internship or work position; just remember the value you have and that if a door doesn't open for you, there surely will be other doors that are waiting for you somewhere else -trust yourself, your knowledge and your skill set.
+
 ***
 
 **Week 10 -  Take care of your eyes, seriously**
