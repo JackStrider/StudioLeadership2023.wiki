@@ -46,13 +46,20 @@ During the first few weeks, we struggled to find the correct rhythm for managing
 
 **Week 5 -  Learn when to say no**
 
+As we embark on our career journeys, we also learn the importance of establishing healthy boundaries in both our work and personal lives. I discovered early on that the word "no" can serve as a complete sentence, effectively communicating our limits and boundaries to others. This approach contributes to a positive work environment and enhances overall productivity. 
+
+As years pass, I've come up with some key points to maintain healthy boundaries with work colleagues and still be sane after, including: defining and knowing your workload, defining your priorities, declining politely, explaining the reason you declined, offering a different solution that won't affect your current workload, and most important of all, be consistent and confident when saying no.
+
 ***
 
-**Week 3 -  **
 
-***
+**Week 6 - Be on Time**
 
-**Week 6 -  **
+Something really fun about coming from a different culture and country is the difference in some relatively common life patterns, just like the simplicity of being on time. Back home, "being on time" depending on the situation could just mean be there after 15 or 30 minutes - you don't want to be so early that nobody besides you and the host is there or so late you are basically the last one to come -. 
+
+As someone who's currently trying to keep up with the lifestyles overseas, I find myself sometimes scrambling to get someplace on time by Americans standards, which is way more to the dot than I am accustomed to. Something that has really helped me is planning my schedule ahead while taking into consideration possible mishaps or blockers in my way, making sure to get out early to arrive a few minutes early to places and make sure that I'm punctual to events, meetings or just hanging ou with friends.
+
+Remember: Punctuality is a skill that you will use every day in your life, not only has a professional but also as part of your community. It shows respect for your time and other's people's time. Punctuality can help your schedule, help you save money and change the way people perceive you as a person.
 
 ***
 
